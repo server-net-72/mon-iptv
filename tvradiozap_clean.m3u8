@@ -75,6 +75,8 @@ https://tvradiozap.eu/675
 https://tvradiozap.eu/1140
 #EXTINF:-1 tvg-id="FR3200001NQ" tvg-name="BBC Earth (GB)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20241015T040214SQUARE.png" tvg-country="Royaume-Uni" group-title="01. TNT-Top",BBC Earth (GB)
 https://tvradiozap.eu/1145
+#EXTINF:-1 tvg-id="" tvg-name="Charlie  (US)" tvg-logo="https://static.wixstatic.com/media/0e69b2_48547f8759bf46c492b9bf15bc96addc~mv2.png/v1/fill/w_360,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Charlie%20Logo.png" tvg-country="USA" group-title="01. TNT-Top",Charlie  (US)
+https://tvradiozap.eu/803
 #EXTINF:-1 tvg-logo="" group-title="02. Archives",2 ---------- Archives
 https://tvradiozap.pages-perso.free.fr/jingles/alea.php/alea.mp3
 #EXTINF:-1 tvg-id="FR: INA 70s" tvg-name="INA 70" tvg-logo="https://images.pluto.tv/series/651fe0613099fc00084bd30e/featuredImage.jpg" tvg-country="France" group-title="02. Archives",INA 70
@@ -313,6 +315,8 @@ https://tvradiozap.eu/910
 https://tvradiozap.eu/704
 #EXTINF:-1 tvg-id="" tvg-name="Terra Mater Wild" tvg-logo="https://www.terramater.at/wp-content/uploads/2024/11/Terra-Mater-Wild.jpg" tvg-country="France" group-title="14. Nature",Terra Mater Wild
 https://tvradiozap.eu/798
+#EXTINF:-1 tvg-id="" tvg-name="The Explorers" tvg-logo="https://assets.theexplorers.com/img/layout/logo_the_explorer_bleu.svg" tvg-country="France" group-title="14. Nature",The Explorers
+https://tvradiozap.eu/757
 #EXTINF:-1 tvg-id="IDF1.fr" tvg-name="20 Minutes TV  (IdF)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/330px-20_Minutes_TV_IDF_logo_%282023%29.png" tvg-country="France" group-title="15. Régional",20 Minutes TV  (IdF)
 https://tvradiozap.eu/681
 #EXTINF:-1 tvg-id="8MontBlanc.fr" tvg-name="8 Mont-Blanc" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_8_Mont_Blanc_2015.svg/330px-Logo_8_Mont_Blanc_2015.svg.png" tvg-country="France" group-title="15. Régional",8 Mont-Blanc
@@ -507,8 +511,12 @@ https://tvradiozap.eu/853
 https://tvradiozap.eu/851
 #EXTINF:-1 tvg-id="pancraceTV.fr" tvg-name="Pancrace TV" tvg-logo="https://pancrace.tv/uploads/images/logo_site_1485347386.jpg" tvg-country="France" group-title="20. Sport",Pancrace TV
 https://tvradiozap.eu/1245
+#EXTINF:-1 tvg-id="" tvg-name="Rugby Zone.tv" tvg-logo="https://info.sportall.tv/rugbyzonetv/images/logo_rugbyzone.png" tvg-country="France" group-title="20. Sport",Rugby Zone.tv
+https://tvradiozap.eu/789
 #EXTINF:-1 tvg-id="" tvg-name="Tennis Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4c/Logo_Tennis_Channel.svg/250px-Logo_Tennis_Channel.svg.png" tvg-country="France" group-title="20. Sport",Tennis Channel
 https://tvradiozap.eu/1234
+#EXTINF:-1 tvg-id="" tvg-name="Loupe Art" tvg-logo="https://loupeart.com/cdn/shop/files/Wordmark_gradient_Thick_300x.png" tvg-country="France" group-title="21. Univers visuel",Loupe Art
+https://tvradiozap.eu/778
 #EXTINF:-1 tvg-id="" tvg-name="RadioTV Mulhouse" tvg-logo="https://i.imgur.com/4esQG8H.png" tvg-country="France" group-title="21. Univers visuel",RadioTV Mulhouse
 https://tvradiozap.eu/1338
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Chansons" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900017MW_20250630T232945SQUARE.png" tvg-country="France" group-title="21. Univers visuel",Stingray Chansons
@@ -521,6 +529,8 @@ https://tvradiozap.eu/809
 https://tvradiozap.eu/776
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Cozy Cafe" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f8f717f72440fb688192f83faa71a8ab/https://image.roku.com/bh-uploads/production/infoHUDLogo/1750260347726_CozyCafe_HUDlogo_centered_260x147.png" tvg-country="Canada" group-title="21. Univers visuel",Stingray Cozy Cafe
 https://tvradiozap.eu/743
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Easylistening" tvg-logo="https://images.plex.tv/photo?size=small-120&url=https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png" tvg-country="Canada" group-title="21. Univers visuel",Stingray Easylistening
+https://tvradiozap.eu/814
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Exitos Latinos" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/ce/Stingray_Latin_Hits.svg/revision/latest" tvg-country="Canada" group-title="21. Univers visuel",Stingray Exitos Latinos
 https://tvradiozap.eu/812
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Free Riding" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d90a57a66251fdda967c2e2b9e6aa25d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1753727436599_StingrayFreeRiding_HUDlogo_centered_260x147.png" tvg-country="Canada" group-title="21. Univers visuel",Stingray Free Riding
@@ -531,6 +541,10 @@ https://tvradiozap.eu/745
 https://tvradiozap.eu/774
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Remember the 80's" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/097e5a61-18cf-4483-a032-c4e4ac187964/variants/49f6b89bd291722c227e312eaa7d04e4380b4c0b7611bf68a82c328d2c00fcb9-width308-quality90.webp" tvg-country="Canada" group-title="21. Univers visuel",Stingray Remember the 80's
 https://tvradiozap.eu/772
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Smooth Jazz" tvg-logo="https://i.imgur.com/h1DsOzH.png" tvg-country="Canada" group-title="21. Univers visuel",Stingray Smooth Jazz
+https://tvradiozap.eu/752
+#EXTINF:-1 tvg-id="" tvg-name="Stingray SPA" tvg-logo="https://i.imgur.com/ywAN923.png" tvg-country="Canada" group-title="21. Univers visuel",Stingray SPA
+https://tvradiozap.eu/805
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Greatest Hits UK" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/eb711ef1-264e-4c63-bc57-d40b99982bbf-width308-quality90.png" tvg-country="Royaume-Uni" group-title="21. Univers visuel",Stingray Greatest Hits UK
 https://tvradiozap.eu/756
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Total Hits UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/15/Stingray_Hits.svg" tvg-country="Royaume-Uni" group-title="21. Univers visuel",Stingray Total Hits UK
@@ -539,10 +553,22 @@ https://tvradiozap.eu/755
 https://tvradiozap.eu/116
 #EXTINF:-1 tvg-id="" tvg-name="Dreamfair" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1d217afd4368f6d221c9b4190be34382/https://image.roku.com/bh-uploads/production/infoHUDLogo/1790879165856_dreamfair_logo_hud.png" tvg-country="USA" group-title="21. Univers visuel",Dreamfair
 https://tvradiozap.eu/734
+#EXTINF:-1 tvg-id="" tvg-name="Drone TV" tvg-logo="https://channels.roku.com/images/18fcd39550984800b9aed5ffa9a1b421-hd.jpg" tvg-country="USA" group-title="21. Univers visuel",Drone TV
+https://tvradiozap.eu/787
 #EXTINF:-1 tvg-id="" tvg-name="Energy TV Music (US)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3523-294x165-FFFFFF.jpg" tvg-country="USA" group-title="21. Univers visuel",Energy TV Music (US)
 https://tvradiozap.eu/1444
+#EXTINF:-1 tvg-id="" tvg-name="iHeartCountry (US)" tvg-logo="https://image.xumo.com/v1/channels/channel/9995102/300x300.webp?type=color_onBlack" tvg-country="USA" group-title="21. Univers visuel",iHeartCountry (US)
+https://tvradiozap.eu/824
 #EXTINF:-1 tvg-id="" tvg-name="iHeartCountry Classics (US)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3395d3b6c6e895a495fd12a2c719b21c/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728501104207_260x147_Image_HUD_2.png" tvg-country="USA" group-title="21. Univers visuel",iHeartCountry Classics (US)
 https://tvradiozap.eu/1518
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Classic Rock (US)" tvg-logo="https://image.xumo.com/v1/channels/channel/99991119/300x300.webp?type=color_onBlack" tvg-country="USA" group-title="21. Univers visuel",Stingray Classic Rock (US)
+https://tvradiozap.eu/810
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Hitlist" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/001b906dca037ab144566908216de346.webp" tvg-country="USA" group-title="21. Univers visuel",Stingray Hitlist
+https://tvradiozap.eu/791
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Hot Country (US)" tvg-logo="https://image.xumo.com/v1/channels/channel/99991118/300x300.webp?type=color_onBlack" tvg-country="USA" group-title="21. Univers visuel",Stingray Hot Country (US)
+https://tvradiozap.eu/806
+#EXTINF:-1 tvg-id="" tvg-name="Stingray Soul Storm (US)" tvg-logo="https://image.xumo.com/v1/channels/channel/99991121/300x300.webp?type=color_onBlack" tvg-country="USA" group-title="21. Univers visuel",Stingray Soul Storm (US)
+https://tvradiozap.eu/807
 #EXTINF:-1 tvg-id="" tvg-name="Aventure" tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" tvg-country="France" group-title="22. Voyage",Aventure
 https://tvradiozap.eu/764
 #EXTINF:-1 tvg-id="FRBC3500002E4" tvg-name="Echappées belles" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/eedf4ae4-7170-48f2-a686-98e80d0d463f-width308-quality100.jpeg" tvg-country="France" group-title="22. Voyage",Echappées belles
