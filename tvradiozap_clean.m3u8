@@ -75,8 +75,6 @@ https://tvradiozap.eu/675
 https://tvradiozap.eu/1140
 #EXTINF:-1 tvg-id="FR3200001NQ" tvg-name="BBC Earth (GB)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20241015T040214SQUARE.png" tvg-country="Royaume-Uni" group-title="01. TNT-Top",BBC Earth (GB)
 https://tvradiozap.eu/1145
-#EXTINF:-1 tvg-id="" tvg-name="Charlie  (US)" tvg-logo="https://static.wixstatic.com/media/0e69b2_48547f8759bf46c492b9bf15bc96addc~mv2.png/v1/fill/w_360,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Charlie%20Logo.png" tvg-country="USA" group-title="01. TNT-Top",Charlie  (US)
-https://tvradiozap.eu/803
 #EXTINF:-1 tvg-logo="" group-title="02. Archives",2 ---------- Archives
 https://tvradiozap.pages-perso.free.fr/jingles/alea.php/alea.mp3
 #EXTINF:-1 tvg-id="FR: INA 70s" tvg-name="INA 70" tvg-logo="https://images.pluto.tv/series/651fe0613099fc00084bd30e/featuredImage.jpg" tvg-country="France" group-title="02. Archives",INA 70
@@ -167,6 +165,8 @@ https://tvradiozap.eu/1235
 https://tvradiozap.eu/1012
 #EXTINF:-1 tvg-id="" tvg-name="FilmRise" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Filmrise.svg/330px-Filmrise.svg.png" tvg-country="Canada" group-title="04. Cinéma",FilmRise
 https://tvradiozap.eu/1239
+#EXTINF:-1 tvg-id="" tvg-name="Charlie  (US)" tvg-logo="https://static.wixstatic.com/media/0e69b2_48547f8759bf46c492b9bf15bc96addc~mv2.png/v1/fill/w_360,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Charlie%20Logo.png" tvg-country="USA" group-title="04. Cinéma",Charlie  (US)
+https://tvradiozap.eu/803
 #EXTINF:-1 tvg-id="" tvg-name="Bastille TV" tvg-logo="https://d2f0ora2gkri0g.cloudfront.net/87/3b/873bc623-80b7-4fc4-8ec2-1e94dc3ccb81.png" tvg-country="France" group-title="05. Culture",Bastille TV
 https://tvradiozap.eu/765
 #EXTINF:-1 tvg-id="PlutoTVHistoire.fr" tvg-name="Histoire (Pluto)" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/thumbnail.jpg" tvg-country="France" group-title="05. Culture",Histoire (Pluto)
