@@ -345,8 +345,6 @@ https://tvradiozap.eu/639
 https://tvradiozap.eu/672
 #EXTINF:-1 tvg-id="Canal32.fr" tvg-name="Canal 32 (Troyes)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Logo_C32_couleur.png/250px-Logo_C32_couleur.png" tvg-country="France" group-title="15. Régional",Canal 32 (Troyes)
 https://tvradiozap.eu/647
-#EXTINF:-1 tvg-id="LMTVSarthe.fr" tvg-name="LMtv Sarthe" tvg-logo="https://lmtv.fr/wp-content/uploads/2026/04/Logo_LMTV_Blue_RVB.png" tvg-country="France" group-title="15. Régional",LMtv Sarthe
-https://tvradiozap.eu/977
 #EXTINF:-1 tvg-id="viaMaTele.fr" tvg-name="Matélé (Aisnes)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Logo_de_MATELE.png" tvg-country="France" group-title="15. Régional",Matélé (Aisnes)
 https://tvradiozap.eu/684
 #EXTINF:-1 tvg-id="" tvg-name="Outre-Mer la 1ère" tvg-logo="https://pictures.live.franceinfo.fr/HKuU2WNBKxcAUIdMD6N8wuYlYuQ/100x100/avatars/martinique-la1ere-1699454391546.png" tvg-country="France" group-title="15. Régional",Outre-Mer la 1ère
