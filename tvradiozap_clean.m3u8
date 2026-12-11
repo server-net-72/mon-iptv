@@ -71,7 +71,7 @@ https://tvradiozap.eu/997
 https://tvradiozap.eu/1044
 #EXTINF:-1 tvg-id="RDI.ca" tvg-name="Ici RDI  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/330px-ICI_RDI_logo.svg.png" tvg-country="Canada" group-title="01. TNT-Top",Ici RDI  (CA)
 https://tvradiozap.eu/675
-#EXTINF:-1 tvg-id="NoovoCinema.ca" tvg-name="Noovo Cinéma  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="01. TNT-Top",Noovo Cinéma  (CA)
+#EXTINF:-1 tvg-id="CA1400008DK" tvg-name="Noovo Cinéma  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="01. TNT-Top",Noovo Cinéma  (CA)
 https://tvradiozap.eu/1140
 #EXTINF:-1 tvg-id="FR3200001NQ" tvg-name="BBC Earth (GB)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20241015T040214SQUARE.png" tvg-country="Royaume-Uni" group-title="01. TNT-Top",BBC Earth (GB)
 https://tvradiozap.eu/1145
@@ -191,9 +191,9 @@ https://tvradiozap.eu/1014
 https://tvradiozap.eu/1083
 #EXTINF:-1 tvg-id="" tvg-name="MHZ  (CA)" tvg-logo="https://vhx.imgix.net/fred/assets/02012a49-7526-4336-8a91-b26db95ab8bc.png?fit=max&h=84&q=92&w=400" tvg-country="Canada" group-title="06. Divertissement",MHZ  (CA)
 https://tvradiozap.eu/1179
-#EXTINF:-1 tvg-id="NoovoComedies.ca" tvg-name="Noovo Comédies  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="06. Divertissement",Noovo Comédies  (CA)
+#EXTINF:-1 tvg-id="CA1300001DN" tvg-name="Noovo Comédies  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="06. Divertissement",Noovo Comédies  (CA)
 https://tvradiozap.eu/1141
-#EXTINF:-1 tvg-id="NoovoComedies.ca" tvg-name="Noovo Téléralités  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="06. Divertissement",Noovo Téléralités  (CA)
+#EXTINF:-1 tvg-id="CA1400006BZ" tvg-name="Noovo Téléralités  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="06. Divertissement",Noovo Téléralités  (CA)
 https://tvradiozap.eu/1142
 #EXTINF:-1 tvg-id="Gong.fr" tvg-name="GONG  (KO)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e7/Gong_%28cha%C3%AEne_de_t%C3%A9l%C3%A9vision%29_Logo.png" tvg-country="Corée du Sud" group-title="06. Divertissement",GONG  (KO)
 https://tvradiozap.eu/663
@@ -317,8 +317,6 @@ https://tvradiozap.eu/704
 https://tvradiozap.eu/798
 #EXTINF:-1 tvg-id="" tvg-name="The Explorers" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ea/Logo_the_explorer_bleu.svg/revision/latest" tvg-country="France" group-title="14. Nature",The Explorers
 https://tvradiozap.eu/757
-#EXTINF:-1 tvg-id="IDF1.fr" tvg-name="20 Minutes TV  (IdF)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/330px-20_Minutes_TV_IDF_logo_%282023%29.png" tvg-country="France" group-title="15. Régional",20 Minutes TV  (IdF)
-https://tvradiozap.eu/681
 #EXTINF:-1 tvg-id="8MontBlanc.fr" tvg-name="8 Mont-Blanc" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_8_Mont_Blanc_2015.svg/330px-Logo_8_Mont_Blanc_2015.svg.png" tvg-country="France" group-title="15. Régional",8 Mont-Blanc
 https://tvradiozap.eu/885
 #EXTINF:-1 tvg-id="DiciTvAlpes.fr" tvg-name="BFM Alpes" tvg-logo="https://images.bfmtv.com/Ae0173vxsMFF7MwersgOLeUZ9TQ=/0x0:0x0/800x0/site_manager_images/image_contenu5_nav_pastilles_1623851237615_1652343029595.jpg" tvg-country="France" group-title="15. Régional",BFM Alpes
