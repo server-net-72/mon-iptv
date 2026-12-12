@@ -511,6 +511,8 @@ https://tvradiozap.eu/1245
 https://tvradiozap.eu/789
 #EXTINF:-1 tvg-id="" tvg-name="Tennis Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4c/Logo_Tennis_Channel.svg/250px-Logo_Tennis_Channel.svg.png" tvg-country="France" group-title="20. Sport",Tennis Channel
 https://tvradiozap.eu/1234
+#EXTINF:-1 tvg-id="" tvg-name="Xtrem Sport" tvg-logo="https://mobibase.com/wp-content/themes/mobibase/assets/images/xtremsports.png" tvg-country="France" group-title="20. Sport",Xtrem Sport
+https://tvradiozap.eu/767
 #EXTINF:-1 tvg-id="" tvg-name="Aventure" tvg-logo="https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png" tvg-country="France" group-title="21. Voyage",Aventure
 https://tvradiozap.eu/764
 #EXTINF:-1 tvg-id="FRBC3500002E4" tvg-name="Echappées belles" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/eedf4ae4-7170-48f2-a686-98e80d0d463f-width308-quality100.jpeg" tvg-country="France" group-title="21. Voyage",Echappées belles
