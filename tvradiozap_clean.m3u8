@@ -1,81 +1,81 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1" tvg-logo="https://companieslogo.com/img/orig/TFI.PA-8c6da426.png" tvg-country="France" group-title="01. TNT-Top",TF1
+#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1" tvg-logo="https://companieslogo.com/img/orig/TFI.PA-8c6da426.png" tvg-country="France" group-title="01. Top/TNT-Europe",TF1
 https://tvradiozap.eu/890
-#EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/330px-Logo_M6_%282020%2C_fond_clair%29.svg.png" tvg-country="France" group-title="01. TNT-Top",M6
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/330px-Logo_M6_%282020%2C_fond_clair%29.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",M6
 https://tvradiozap.eu/664
-#EXTINF:-1 tvg-id="Arte.fr" tvg-name="Arte" tvg-logo="https://images.squarespace-cdn.com/content/v1/553f926ce4b0a46bddb4baf6/1561374992682-AQP12A8997URCIOMDY5I/ARTE-seul-2.png" tvg-country="France" group-title="01. TNT-Top",Arte
+#EXTINF:-1 tvg-id="Arte.fr" tvg-name="Arte" tvg-logo="https://images.squarespace-cdn.com/content/v1/553f926ce4b0a46bddb4baf6/1561374992682-AQP12A8997URCIOMDY5I/ARTE-seul-2.png" tvg-country="France" group-title="01. Top/TNT-Europe",Arte
 https://tvradiozap.eu/640
-#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/W9-Logo.svg/330px-W9-Logo.svg.png" tvg-country="France" group-title="01. TNT-Top",W9
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/W9-Logo.svg/330px-W9-Logo.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",W9
 https://tvradiozap.eu/897
-#EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/330px-TMC_logo_2016.svg.png" tvg-country="France" group-title="01. TNT-Top",TMC
+#EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/330px-TMC_logo_2016.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",TMC
 https://tvradiozap.eu/895
-#EXTINF:-1 tvg-id="NT1.fr" tvg-name="TFX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/330px-TFX_logo.svg.png" tvg-country="France" group-title="01. TNT-Top",TFX
+#EXTINF:-1 tvg-id="NT1.fr" tvg-name="TFX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/330px-TFX_logo.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",TFX
 https://tvradiozap.eu/896
-#EXTINF:-1 tvg-id="Gulli.fr" tvg-name="Gulli" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Gulli_logo_2023.png/330px-Gulli_logo_2023.png" tvg-country="France" group-title="01. TNT-Top",Gulli
+#EXTINF:-1 tvg-id="Gulli.fr" tvg-name="Gulli" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Gulli_logo_2023.png/330px-Gulli_logo_2023.png" tvg-country="France" group-title="01. Top/TNT-Europe",Gulli
 https://tvradiozap.eu/680
-#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169bfmtvcouleurs.png" tvg-country="France" group-title="01. TNT-Top",BFM TV
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169bfmtvcouleurs.png" tvg-country="France" group-title="01. Top/TNT-Europe",BFM TV
 https://tvradiozap.eu/727
-#EXTINF:-1 tvg-id="CNews.fr" tvg-name="CNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Canal_News_logo.svg/330px-Canal_News_logo.svg.png" tvg-country="France" group-title="01. TNT-Top",CNews
+#EXTINF:-1 tvg-id="CNews.fr" tvg-name="CNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Canal_News_logo.svg/330px-Canal_News_logo.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",CNews
 https://tvradiozap.eu/642
-#EXTINF:-1 tvg-id="LCI.fr" tvg-name="LCI" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b4/LCI_logo_%282016%29.png/330px-LCI_logo_%282016%29.png" tvg-country="France" group-title="01. TNT-Top",LCI
+#EXTINF:-1 tvg-id="LCI.fr" tvg-name="LCI" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b4/LCI_logo_%282016%29.png/330px-LCI_logo_%282016%29.png" tvg-country="France" group-title="01. Top/TNT-Europe",LCI
 https://tvradiozap.eu/899
-#EXTINF:-1 tvg-id="FranceInfo.fr" tvg-name="France Info" tvg-logo="https://img.20mn.fr/0Gkk_u0qS22pBMK_ysg7kQ/1200x768_logo-chaine-france-info" tvg-country="France" group-title="01. TNT-Top",France Info
+#EXTINF:-1 tvg-id="FranceInfo.fr" tvg-name="France Info" tvg-logo="https://img.20mn.fr/0Gkk_u0qS22pBMK_ysg7kQ/1200x768_logo-chaine-france-info" tvg-country="France" group-title="01. Top/TNT-Europe",France Info
 https://tvradiozap.eu/834
-#EXTINF:-1 tvg-id="" tvg-name="Novo19" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/330px-Logo_NOVO19_-_2025.svg.png" tvg-country="France" group-title="01. TNT-Top",Novo19
+#EXTINF:-1 tvg-id="" tvg-name="Novo19" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/330px-Logo_NOVO19_-_2025.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",Novo19
 https://tvradiozap.eu/737
-#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 Séries Films" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/330px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" tvg-country="France" group-title="01. TNT-Top",TF1 Séries Films
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 Séries Films" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/330px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",TF1 Séries Films
 https://tvradiozap.eu/649
-#EXTINF:-1 tvg-id="6TER.fr" tvg-name="6TER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/330px-Logo_6ter_2016.svg.png" tvg-country="France" group-title="01. TNT-Top",6TER
+#EXTINF:-1 tvg-id="6TER.fr" tvg-name="6TER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/330px-Logo_6ter_2016.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",6TER
 https://tvradiozap.eu/638
-#EXTINF:-1 tvg-id="Numero23.fr" tvg-name="RMC Story" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169rmcstorycouleurs.png" tvg-country="France" group-title="01. TNT-Top",RMC Story
+#EXTINF:-1 tvg-id="Numero23.fr" tvg-name="RMC Story" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169rmcstorycouleurs.png" tvg-country="France" group-title="01. Top/TNT-Europe",RMC Story
 https://tvradiozap.eu/644
-#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-name="RMC Découverte" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169rmcdecouvertecouleurs.png" tvg-country="France" group-title="01. TNT-Top",RMC Découverte
+#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-name="RMC Découverte" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169rmcdecouvertecouleurs.png" tvg-country="France" group-title="01. Top/TNT-Europe",RMC Découverte
 https://tvradiozap.eu/898
-#EXTINF:-1 tvg-id="Cherie25.fr" tvg-name="RMC Life" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/RMC_Life_logo_2025.svg/330px-RMC_Life_logo_2025.svg.png" tvg-country="France" group-title="01. TNT-Top",RMC Life
+#EXTINF:-1 tvg-id="Cherie25.fr" tvg-name="RMC Life" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/RMC_Life_logo_2025.svg/330px-RMC_Life_logo_2025.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",RMC Life
 https://tvradiozap.eu/646
-#EXTINF:-1 tvg-id="ViaGrandParis.fr" tvg-name="Le Figaro TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Le_Figaro_TV_IDF_%282023%29.png/330px-Le_Figaro_TV_IDF_%282023%29.png" tvg-country="France" group-title="01. TNT-Top",Le Figaro TV
+#EXTINF:-1 tvg-id="ViaGrandParis.fr" tvg-name="Le Figaro TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Le_Figaro_TV_IDF_%282023%29.png/330px-Le_Figaro_TV_IDF_%282023%29.png" tvg-country="France" group-title="01. Top/TNT-Europe",Le Figaro TV
 https://tvradiozap.eu/656
-#EXTINF:-1 tvg-id="" tvg-name="Arte Invitation au Voyage" tvg-logo="https://carolinepochon.com/wp-content/uploads/2021/01/53415038_2053883741393312_4356529020758654976_o.png?w=300" tvg-country="France" group-title="01. TNT-Top",Arte Invitation au Voyage
+#EXTINF:-1 tvg-id="" tvg-name="Arte Invitation au Voyage" tvg-logo="https://carolinepochon.com/wp-content/uploads/2021/01/53415038_2053883741393312_4356529020758654976_o.png?w=300" tvg-country="France" group-title="01. Top/TNT-Europe",Arte Invitation au Voyage
 https://tvradiozap.eu/91
-#EXTINF:-1 tvg-id="FR:.Brefcinema.fr" tvg-name="BrefCinéma" tvg-logo="https://images.samsung.com/is/image/samsung/assets/fr/smart-tv/samsung-tv-plus/all-channels/Brefcinema.png?$330_186_PNG$" tvg-country="France" group-title="01. TNT-Top",BrefCinéma
+#EXTINF:-1 tvg-id="FR:.Brefcinema.fr" tvg-name="BrefCinéma" tvg-logo="https://images.samsung.com/is/image/samsung/assets/fr/smart-tv/samsung-tv-plus/all-channels/Brefcinema.png?$330_186_PNG$" tvg-country="France" group-title="01. Top/TNT-Europe",BrefCinéma
 https://tvradiozap.eu/858
-#EXTINF:-1 tvg-id="Brut.fr" tvg-name="Brut" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brut_logo.svg/330px-Brut_logo.svg.png" tvg-country="France" group-title="01. TNT-Top",Brut
+#EXTINF:-1 tvg-id="Brut.fr" tvg-name="Brut" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brut_logo.svg/330px-Brut_logo.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",Brut
 https://tvradiozap.eu/1501
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/2/24/Logos_FRANCE24_RVB_2013.svg/330px-Logos_FRANCE24_RVB_2013.svg.png" tvg-country="France" group-title="01. TNT-Top",France 24
+#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/2/24/Logos_FRANCE24_RVB_2013.svg/330px-Logos_FRANCE24_RVB_2013.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",France 24
 https://tvradiozap.eu/671
-#EXTINF:-1 tvg-id="" tvg-name="Red Bull" tvg-logo="https://cdn.imgbin.com/21/3/24/imgbin-red-bull-tv-television-film-streaming-media-red-bull-02Jy28szeKm0wszFQpU57gWtY.jpg" tvg-country="France" group-title="01. TNT-Top",Red Bull
+#EXTINF:-1 tvg-id="" tvg-name="Red Bull" tvg-logo="https://cdn.imgbin.com/21/3/24/imgbin-red-bull-tv-television-film-streaming-media-red-bull-02Jy28szeKm0wszFQpU57gWtY.jpg" tvg-country="France" group-title="01. Top/TNT-Europe",Red Bull
 https://tvradiozap.eu/1522
-#EXTINF:-1 tvg-id="SportEnFrance.fr" tvg-name="Sport en France" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/Sport_en_France_Logo.png/330px-Sport_en_France_Logo.png" tvg-country="France" group-title="01. TNT-Top",Sport en France
+#EXTINF:-1 tvg-id="SportEnFrance.fr" tvg-name="Sport en France" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/Sport_en_France_Logo.png/330px-Sport_en_France_Logo.png" tvg-country="France" group-title="01. Top/TNT-Europe",Sport en France
 https://tvradiozap.eu/703
-#EXTINF:-1 tvg-id="01TV.fr" tvg-name="Tech&Co" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/Tech_%26_Co.svg/500px-Tech_%26_Co.svg.png" tvg-country="France" group-title="01. TNT-Top",Tech&Co
+#EXTINF:-1 tvg-id="01TV.fr" tvg-name="Tech&Co" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/Tech_%26_Co.svg/500px-Tech_%26_Co.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",Tech&Co
 https://tvradiozap.eu/878
-#EXTINF:-1 tvg-id="TrendsZ.be" tvg-name="Trends Z (BE)" tvg-logo="https://www.csa.be/wp-content/uploads/2009/07/Trends-Z-Blauw.png" tvg-country="Belgique" group-title="01. TNT-Top",Trends Z (BE)
+#EXTINF:-1 tvg-id="TrendsZ.be" tvg-name="Trends Z (BE)" tvg-logo="https://www.csa.be/wp-content/uploads/2009/07/Trends-Z-Blauw.png" tvg-country="Belgique" group-title="01. Top/TNT-Europe",Trends Z (BE)
 https://tvradiozap.eu/1271
-#EXTINF:-1 tvg-id="TVMonaco.mc" tvg-name="TV Monaco (MC)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/TV_Monaco_logo.png/960px-TV_Monaco_logo.png" tvg-country="Monaco" group-title="01. TNT-Top",TV Monaco (MC)
+#EXTINF:-1 tvg-id="TVMonaco.mc" tvg-name="TV Monaco (MC)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/TV_Monaco_logo.png/960px-TV_Monaco_logo.png" tvg-country="Monaco" group-title="01. Top/TNT-Europe",TV Monaco (MC)
 https://tvradiozap.eu/886
-#EXTINF:-1 tvg-id="RTS1.ch" tvg-name="RTS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/RTS_1_Logo_2023.svg/330px-RTS_1_Logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",RTS1
+#EXTINF:-1 tvg-id="RTS1.ch" tvg-name="RTS1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/RTS_1_Logo_2023.svg/330px-RTS_1_Logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",RTS1
 https://tvradiozap.eu/903
-#EXTINF:-1 tvg-id="RougeTV.ch" tvg-name="Carac1 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/7/74/CARAC1_logo_2023.svg/330px-CARAC1_logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",Carac1 (CH)
+#EXTINF:-1 tvg-id="RougeTV.ch" tvg-name="Carac1 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/7/74/CARAC1_logo_2023.svg/330px-CARAC1_logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Carac1 (CH)
 https://tvradiozap.eu/661
-#EXTINF:-1 tvg-id="ONETV.ch" tvg-name="Carac2 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e8/CARAC2_logo_2023.svg/330px-CARAC2_logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",Carac2 (CH)
+#EXTINF:-1 tvg-id="ONETV.ch" tvg-name="Carac2 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e8/CARAC2_logo_2023.svg/330px-CARAC2_logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Carac2 (CH)
 https://tvradiozap.eu/666
-#EXTINF:-1 tvg-id="LFMTV.ch" tvg-name="Carac3 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/55/CARAC3_logo_2023.svg/330px-CARAC3_logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",Carac3 (CH)
+#EXTINF:-1 tvg-id="LFMTV.ch" tvg-name="Carac3 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/55/CARAC3_logo_2023.svg/330px-CARAC3_logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Carac3 (CH)
 https://tvradiozap.eu/667
-#EXTINF:-1 tvg-id="CARAC4.ch" tvg-name="Carac4 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/0/02/CARAC4_logo_2023.svg/330px-CARAC4_logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",Carac4 (CH)
+#EXTINF:-1 tvg-id="CARAC4.ch" tvg-name="Carac4 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/0/02/CARAC4_logo_2023.svg/330px-CARAC4_logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Carac4 (CH)
 https://tvradiozap.eu/1161
-#EXTINF:-1 tvg-id="LemanBleu.ch" tvg-name="Leman Bleu  (CH)" tvg-logo="https://i.imgur.com/6ijbSTr.png" tvg-country="Suisse" group-title="01. TNT-Top",Leman Bleu  (CH)
+#EXTINF:-1 tvg-id="LemanBleu.ch" tvg-name="Leman Bleu  (CH)" tvg-logo="https://i.imgur.com/6ijbSTr.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Leman Bleu  (CH)
 https://tvradiozap.eu/669
-#EXTINF:-1 tvg-id="" tvg-name="Carac5 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c5/CARAC5_logo_2025.svg/330px-CARAC5_logo_2025.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",Carac5 (CH)
+#EXTINF:-1 tvg-id="" tvg-name="Carac5 (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c5/CARAC5_logo_2025.svg/330px-CARAC5_logo_2025.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",Carac5 (CH)
 https://tvradiozap.eu/997
-#EXTINF:-1 tvg-id="" tvg-name="RTS Info (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/RTS_Info_Logo_2023.svg/langfr-330px-RTS_Info_Logo_2023.svg.png" tvg-country="Suisse" group-title="01. TNT-Top",RTS Info (CH)
+#EXTINF:-1 tvg-id="" tvg-name="RTS Info (CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/RTS_Info_Logo_2023.svg/langfr-330px-RTS_Info_Logo_2023.svg.png" tvg-country="Suisse" group-title="01. Top/TNT-Europe",RTS Info (CH)
 https://tvradiozap.eu/1044
-#EXTINF:-1 tvg-id="RDI.ca" tvg-name="Ici RDI  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/330px-ICI_RDI_logo.svg.png" tvg-country="Canada" group-title="01. TNT-Top",Ici RDI  (CA)
+#EXTINF:-1 tvg-id="RDI.ca" tvg-name="Ici RDI  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/330px-ICI_RDI_logo.svg.png" tvg-country="Canada" group-title="01. Top/TNT-Europe",Ici RDI  (CA)
 https://tvradiozap.eu/675
-#EXTINF:-1 tvg-id="CA1400008DK" tvg-name="Noovo Cinéma  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="01. TNT-Top",Noovo Cinéma  (CA)
+#EXTINF:-1 tvg-id="CA1400008DK" tvg-name="Noovo Cinéma  (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Noovo_logo.png" tvg-country="Canada" group-title="01. Top/TNT-Europe",Noovo Cinéma  (CA)
 https://tvradiozap.eu/1140
-#EXTINF:-1 tvg-id="FR3200001NQ" tvg-name="BBC Earth (GB)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20241015T040214SQUARE.png" tvg-country="Royaume-Uni" group-title="01. TNT-Top",BBC Earth (GB)
+#EXTINF:-1 tvg-id="FR3200001NQ" tvg-name="BBC Earth (GB)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20241015T040214SQUARE.png" tvg-country="Royaume-Uni" group-title="01. Top/TNT-Europe",BBC Earth (GB)
 https://tvradiozap.eu/1145
-#EXTINF:-1 tvg-logo="" group-title="02. Archives",2 ---------- Archives
+#EXTINF:-1 tvg-logo="" group-title="02. Archives",02 ---------- Archives
 https://tvradiozap.pages-perso.free.fr/jingles/alea.php/alea.mp3
 #EXTINF:-1 tvg-id="FR: INA 70s" tvg-name="INA 70" tvg-logo="https://images.pluto.tv/series/651fe0613099fc00084bd30e/featuredImage.jpg" tvg-country="France" group-title="02. Archives",INA 70
 https://tvradiozap.eu/935
