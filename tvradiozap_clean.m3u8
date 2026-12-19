@@ -121,6 +121,8 @@ https://tvradiozap.eu/782
 https://tvradiozap.eu/861
 #EXTINF:-1 tvg-id="" tvg-name="Dragon TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR130000539_20261013T053842SQUARE.png" tvg-country="France" group-title="04. Cinéma",Dragon TV
 https://tvradiozap.eu/1099
+#EXTINF:-1 tvg-id="" tvg-name="Dragon TV (CN)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR130000539_20261013T053842SQUARE.png" tvg-country="France" group-title="04. Cinéma",Dragon TV (CN)
+https://tvradiozap.eu/862
 #EXTINF:-1 tvg-id="FRBB340000115" tvg-name="Emotion'L" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/130d95fd-f638-4e54-bde9-5d0af0941974-emotion-l-1639670054-width330-quality90.jpeg" tvg-country="France" group-title="04. Cinéma",Emotion'L
 https://tvradiozap.eu/860
 #EXTINF:-1 tvg-id="" tvg-name="French Collection (Pluto)" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/thumbnail.jpg" tvg-country="France" group-title="04. Cinéma",French Collection (Pluto)
