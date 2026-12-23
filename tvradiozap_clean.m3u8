@@ -221,10 +221,6 @@ https://tvradiozap.eu/1278
 https://tvradiozap.eu/665
 #EXTINF:-1 tvg-id="ETV.gp" tvg-name="ETV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/9/95/ETV_logo_2014.png" tvg-country="France Guadeloupe" group-title="09. Généraliste",ETV
 https://tvradiozap.eu/959
-#EXTINF:-1 tvg-id="CBVT.ca" tvg-name="Ici Télé (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/0/04/ICI_T%C3%A9l%C3%A9_logo.svg/langfr-330px-ICI_T%C3%A9l%C3%A9_logo.svg.png" tvg-country="Canada" group-title="09. Généraliste",Ici Télé (CA)
-https://tvradiozap.eu/909
-#EXTINF:-1 tvg-id="" tvg-name="TVA (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/330px-TVA_logo_2020.svg.png" tvg-country="Canada" group-title="09. Généraliste",TVA (CA)
-https://tvradiozap.eu/1210
 #EXTINF:-1 tvg-id="FR:.CGTN.fr" tvg-name="CGTN Français  (CN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/CGTN_-_français.png/330px-CGTN_-_français.png" tvg-country="Chine" group-title="09. Généraliste",CGTN Français  (CN)
 https://tvradiozap.eu/668
 #EXTINF:-1 tvg-id="BFM2.fr" tvg-name="BFM2" tvg-logo="https://th.bing.com/th/id/OIP.fez30n7UjPAbkbu95Z0YWgHaEK?w=640&h=360&c=1&dpr=1.5" tvg-country="France" group-title="10. Info",BFM2
@@ -239,8 +235,6 @@ https://tvradiozap.eu/673
 https://tvradiozap.eu/676
 #EXTINF:-1 tvg-id="Euronews.fr" tvg-name="Euronews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Euronews._2016_alternative_logo.png/330px-Euronews._2016_alternative_logo.png" tvg-country="Paneurope" group-title="10. Info",Euronews
 https://tvradiozap.eu/643
-#EXTINF:-1 tvg-id="LCN.ca" tvg-name="LCN" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e7/LCN_%28logo%2C_2020%29.svg" tvg-country="Canada" group-title="10. Info",LCN
-https://tvradiozap.eu/1048
 #EXTINF:-1 tvg-id="" tvg-name="100% Kidz" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400004L5_20251230T031031SQUARE.png" tvg-country="France" group-title="11. Jeunesse",100% Kidz
 https://tvradiozap.eu/1384
 #EXTINF:-1 tvg-id="FRBD5100001ZA" tvg-name="ADN" tvg-logo="https://m.media-amazon.com/images/I/51s-YfZ2TlS.png" tvg-country="France" group-title="11. Jeunesse",ADN
@@ -395,30 +389,6 @@ https://tvradiozap.eu/847
 https://tvradiozap.eu/848
 #EXTINF:-1 tvg-id="LaTele.ch" tvg-name="La Télé  (Fribourg CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/5c/Logo_La_Tele_Vaud_Fribourg.svg/330px-Logo_La_Tele_Vaud_Fribourg.svg.png" tvg-country="Suisse" group-title="15. Régional",La Télé  (Fribourg CH)
 https://tvradiozap.eu/699
-#EXTINF:-1 tvg-id="" tvg-name="Ici  Acadie (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/langfr-330px-ICI_Acadie_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici  Acadie (CA)
-https://tvradiozap.eu/1212
-#EXTINF:-1 tvg-id="" tvg-name="Ici  Est-du-Québec (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/0/04/ICI_T%C3%A9l%C3%A9_logo.svg/langfr-330px-ICI_T%C3%A9l%C3%A9_logo.svg.png" tvg-country="Canada" group-title="15. Régional",Ici  Est-du-Québec (CA)
-https://tvradiozap.eu/1215
-#EXTINF:-1 tvg-id="" tvg-name="Ici Alberta (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/ICI_Alberta_logo_2018.svg/langfr-330px-ICI_Alberta_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Alberta (CA)
-https://tvradiozap.eu/1204
-#EXTINF:-1 tvg-id="" tvg-name="Ici Colombie Britannique (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/ICI_Colombie-Britannique_logo_2018.svg/langfr-330px-ICI_Colombie-Britannique_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Colombie Britannique (CA)
-https://tvradiozap.eu/1207
-#EXTINF:-1 tvg-id="" tvg-name="Ici Grand Montréal (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/ICI_Grand_Montr%C3%A9al_logo_2018.svg/langfr-330px-ICI_Grand_Montr%C3%A9al_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Grand Montréal (CA)
-https://tvradiozap.eu/1205
-#EXTINF:-1 tvg-id="" tvg-name="Ici Manitoba (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/langfr-330px-ICI_Manitoba_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Manitoba (CA)
-https://tvradiozap.eu/1203
-#EXTINF:-1 tvg-id="" tvg-name="Ici Mauricie-Centre-du-Québec (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/ICI_Mauricie%E2%80%93Centre-du-Qu%C3%A9bec_logo_2018.svg/langfr-330px-ICI_Mauricie%E2%80%93Centre-du-Qu%C3%A9bec_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Mauricie-Centre-du-Québec (CA)
-https://tvradiozap.eu/1214
-#EXTINF:-1 tvg-id="" tvg-name="Ici Ontario (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ICI_Ontario_logo_2018.svg/langfr-330px-ICI_Ontario_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Ontario (CA)
-https://tvradiozap.eu/1206
-#EXTINF:-1 tvg-id="" tvg-name="Ici Ottawa-Gatineau (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/ICI_Ottawa-Gatineau_logo_2018.svg/langfr-330px-ICI_Ottawa-Gatineau_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Ottawa-Gatineau (CA)
-https://tvradiozap.eu/1211
-#EXTINF:-1 tvg-id="" tvg-name="Ici Québec (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/ICI_Qu%C3%A9bec_logo_2018.svg/langfr-330px-ICI_Qu%C3%A9bec_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Québec (CA)
-https://tvradiozap.eu/1209
-#EXTINF:-1 tvg-id="" tvg-name="Ici Saguenay-Lac-St-Jean (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/ICI_Saguenay%E2%80%93Lac-Saint-Jean_logo_2018.svg/330px-ICI_Saguenay%E2%80%93Lac-Saint-Jean_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Saguenay-Lac-St-Jean (CA)
-https://tvradiozap.eu/1213
-#EXTINF:-1 tvg-id="" tvg-name="Ici Saskatchewan (CA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/langfr-330px-ICI_Saskatchewan_logo_2018.svg.png" tvg-country="Canada" group-title="15. Régional",Ici Saskatchewan (CA)
-https://tvradiozap.eu/1216
 #EXTINF:-1 tvg-id="" tvg-name="TVRS  (CA)" tvg-logo="https://fedetvc.qc.ca/documents/medias/_t900/tvrs005_logo_coul-1692736372.jpg" tvg-country="Canada" group-title="15. Régional",TVRS  (CA)
 https://tvradiozap.eu/1422
 #EXTINF:-1 tvg-id="" tvg-name="100% Docs Crime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD39000064E_20251118T015629SQUARE.png" tvg-country="France" group-title="16. Reportages",100% Docs Crime
