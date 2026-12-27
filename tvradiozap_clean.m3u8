@@ -389,6 +389,8 @@ https://tvradiozap.eu/697
 https://tvradiozap.eu/847
 #EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch" tvg-name="Canal Alpha Neuchatel (CH)" tvg-logo="https://canalalpha.ch/og-image-canal-alpha.png" tvg-country="Suisse" group-title="15. Régional",Canal Alpha Neuchatel (CH)
 https://tvradiozap.eu/848
+#EXTINF:-1 tvg-id="" tvg-name="Canal B  (Bienne CH)" tvg-logo="https://canalb.ch/og-image-canalb.png" tvg-country="Suisse" group-title="15. Régional",Canal B  (Bienne CH)
+https://tvradiozap.eu/741
 #EXTINF:-1 tvg-id="LaTele.ch" tvg-name="La Télé  (Fribourg CH)" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/5c/Logo_La_Tele_Vaud_Fribourg.svg/330px-Logo_La_Tele_Vaud_Fribourg.svg.png" tvg-country="Suisse" group-title="15. Régional",La Télé  (Fribourg CH)
 https://tvradiozap.eu/699
 #EXTINF:-1 tvg-id="" tvg-name="TVRS  (CA)" tvg-logo="https://fedetvc.qc.ca/documents/medias/_t900/tvrs005_logo_coul-1692736372.jpg" tvg-country="Canada" group-title="15. Régional",TVRS  (CA)
