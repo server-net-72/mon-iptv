@@ -39,8 +39,6 @@ https://tvradiozap.eu/656
 https://tvradiozap.eu/91
 #EXTINF:-1 tvg-id="FR:.Brefcinema.fr" tvg-name="BrefCinéma" tvg-logo="https://images.samsung.com/is/image/samsung/assets/fr/smart-tv/samsung-tv-plus/all-channels/Brefcinema.png?$330_186_PNG$" tvg-country="France" group-title="01. Top/TNT-Europe",BrefCinéma
 https://tvradiozap.eu/858
-#EXTINF:-1 tvg-id="Brut.fr" tvg-name="Brut" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brut_logo.svg/330px-Brut_logo.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",Brut
-https://tvradiozap.eu/1501
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/2/24/Logos_FRANCE24_RVB_2013.svg/330px-Logos_FRANCE24_RVB_2013.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",France 24
 https://tvradiozap.eu/671
 #EXTINF:-1 tvg-id="" tvg-name="Red Bull" tvg-logo="https://cdn.imgbin.com/21/3/24/imgbin-red-bull-tv-television-film-streaming-media-red-bull-02Jy28szeKm0wszFQpU57gWtY.jpg" tvg-country="France" group-title="01. Top/TNT-Europe",Red Bull
@@ -213,6 +211,8 @@ https://tvradiozap.eu/1016
 https://tvradiozap.eu/873
 #EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-name="BFM Business" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/edito/attachment/animation/tile/logoschaines169bfmbusinesscouleursnew.png" tvg-country="France" group-title="08. Economie",BFM Business
 https://tvradiozap.eu/874
+#EXTINF:-1 tvg-id="Brut.fr" tvg-name="Brut" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Brut_logo.svg/330px-Brut_logo.svg.png" tvg-country="France" group-title="09. Généraliste",Brut
+https://tvradiozap.eu/1501
 #EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+ (plages en clair)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Canal-Logo.png/960px-Canal-Logo.png" tvg-country="France" group-title="09. Généraliste",Canal+ (plages en clair)
 https://tvradiozap.eu/670
 #EXTINF:-1 tvg-id="" tvg-name="TV5Monde Asie" tvg-logo="https://www.medianews4u.com/wp-content/uploads/2016/05/TV5monde-asie-2.jpg" tvg-country="France" group-title="09. Généraliste",TV5Monde Asie
