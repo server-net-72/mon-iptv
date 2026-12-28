@@ -243,8 +243,12 @@ https://tvradiozap.eu/1384
 https://tvradiozap.eu/978
 #EXTINF:-1 tvg-id="FR4800002NE" tvg-name="Caillou" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/61633a60b83c39718b80c718ad9b6a346a73cb3961813446fc0da382b71d02a6.jpg" tvg-country="France" group-title="11. Jeunesse",Caillou
 https://tvradiozap.eu/905
-#EXTINF:-1 tvg-id="Cartoonito.fr" tvg-name="Cartoonito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" tvg-country="France" group-title="11. Jeunesse",Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.fr" tvg-name="Cartoonito 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" tvg-country="France" group-title="11. Jeunesse",Cartoonito 1
 https://tvradiozap.eu/1391
+#EXTINF:-1 tvg-id="Cartoonito.fr" tvg-name="Cartoonito 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" tvg-country="France" group-title="11. Jeunesse",Cartoonito 3
+https://tvradiozap.eu/1585
+#EXTINF:-1 tvg-id="Cartoonito.fr" tvg-name="Cartoonito 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" tvg-country="France" group-title="11. Jeunesse",Cartoonito 4
+https://tvradiozap.eu/1532
 #EXTINF:-1 tvg-id="" tvg-name="Les Schtroumpfs (Pluto)" tvg-logo="https://images.pluto.tv/channels/68b16d2282862c1f067dc763/thumbnail_1760383271593.jpg" tvg-country="France" group-title="11. Jeunesse",Les Schtroumpfs (Pluto)
 https://tvradiozap.eu/1385
 #EXTINF:-1 tvg-id="FR:.Famille.-.Rakuten.TV.fr" tvg-name="Rakuten TV Famille" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/e6d2c8ac-84c1-4f0e-85cb-9ec41be9b3df-width200-quality90.jpeg" tvg-country="France" group-title="11. Jeunesse",Rakuten TV Famille
