@@ -21,8 +21,6 @@ https://tvradiozap.eu/642
 https://tvradiozap.eu/899
 #EXTINF:-1 tvg-id="FranceInfo.fr" tvg-name="France Info" tvg-logo="https://img.20mn.fr/0Gkk_u0qS22pBMK_ysg7kQ/1200x768_logo-chaine-france-info" tvg-country="France" group-title="01. Top/TNT-Europe",France Info
 https://tvradiozap.eu/834
-#EXTINF:-1 tvg-id="" tvg-name="Novo19" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/330px-Logo_NOVO19_-_2025.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",Novo19
-https://tvradiozap.eu/737
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-name="TF1 Séries Films" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/330px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",TF1 Séries Films
 https://tvradiozap.eu/649
 #EXTINF:-1 tvg-id="6TER.fr" tvg-name="6TER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/330px-Logo_6ter_2016.svg.png" tvg-country="France" group-title="01. Top/TNT-Europe",6TER
@@ -293,7 +291,7 @@ https://tvradiozap.eu/679
 https://tvradiozap.eu/1483
 #EXTINF:-1 tvg-id="PTV.fr" tvg-name="PTV (52+55)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Logo_PTV_2022.png/250px-Logo_PTV_2022.png" tvg-country="France" group-title="13. Local",PTV (52+55)
 https://tvradiozap.eu/883
-#EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V (67)" tvg-logo="https://www.tv3v.fr/images/logo_tv3v.png" tvg-country="France" group-title="13. Local",TV3V (67)
+#EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V (67)" tvg-logo="https://www.bellefaye.com/uploads/media/5/b/5b4485815c912.jpg" tvg-country="France" group-title="13. Local",TV3V (67)
 https://tvradiozap.eu/907
 #EXTINF:-1 tvg-id="TV7Colmar.fr" tvg-name="TV7 Colmar" tvg-logo="https://play-lh.googleusercontent.com/ueU1-Uf0-gY6ktpgJ3GE6wfcaG05ud8a6plswApnT9xiP0nKqQZICLAoo6eEJkFO4w0=w480-h960-rw" tvg-country="France" group-title="13. Local",TV7 Colmar
 https://tvradiozap.eu/690
@@ -405,7 +403,7 @@ https://tvradiozap.eu/1545
 https://tvradiozap.eu/1228
 #EXTINF:-1 tvg-id="" tvg-name="Au coeur du danger" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3900002FW_20260310T031715SQUARE.png" tvg-country="France" group-title="16. Reportages",Au coeur du danger
 https://tvradiozap.eu/1074
-#EXTINF:-1 tvg-id="" tvg-name="Bons plans & Arnaques" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3900003ZH_20260616T034218SQUARE.png&h=250" tvg-country="France" group-title="16. Reportages",Bons plans & Arnaques
+#EXTINF:-1 tvg-id="" tvg-name="Bons plans & Arnaques" tvg-logo="https://fusion.molotov.tv/arts/i/150x150/Ch0SGwoUp-8JMLtIPhypOnzlpFecN-Z8zoESA3BuZw/png" tvg-country="France" group-title="16. Reportages",Bons plans & Arnaques
 https://tvradiozap.eu/736
 #EXTINF:-1 tvg-id="" tvg-name="Crime Enquêtes & Faits divers" tvg-logo="https://img1.oqee.net/channel_pictures/3738/w300" tvg-country="France" group-title="16. Reportages",Crime Enquêtes & Faits divers
 https://tvradiozap.eu/81
